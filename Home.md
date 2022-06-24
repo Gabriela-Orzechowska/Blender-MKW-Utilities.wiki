@@ -41,8 +41,7 @@ The plugin supports also all possible collision flags:
 - _Bounce_: Disabling this flag won't cause players to bounce when colliding. Also used to avoid _Bean Corners_.
 
 **For Fall boundaries**:
-- _KMP Index_: If fall boundary uses object like [_pocha_](https://szs.wiimm.de/cgi/mkw/track-ref/object/pocha), this will define which entry of object in KMP to use.
-
+- _KMP Index_: If fall boundary uses object like [_pocha_](https://szs.wiimm.de/cgi/mkw/track-ref/object/pocha), this will define which entry of object in KMP to use. (Index defines in Setting 1 of the object)
 **For Force Recalculation**:
 - _AREA Index_: Defines to which AREA reroute enemies and items.
 
