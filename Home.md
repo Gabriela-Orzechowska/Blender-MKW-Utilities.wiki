@@ -1,8 +1,5 @@
 # Plugin Tutorial
 
-# **Notes**
-___AREA Section to be made___   
-This plugin requires [KMP Cloud](https://wiki.tockdom.com/wiki/KMP_Cloud) to export [KMP](https://wiki.tockdom.com/wiki/KMP) data.
 
 # **Installation**
 Download the newest verion of the plugin from [GitHub](https://github.com/Gabriela-Orzechowska/Blender-MKW-Utilities/releases/latest).  
