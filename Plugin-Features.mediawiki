@@ -110,3 +110,9 @@
 *** Use Export Scale for Translation: Multiply Translate and Shift transformations by Export Scale.
 [[https://media.discordapp.net/attachments/946072225419776030/1102135981961920552/image.png|thumb]]
 
+= Preferences =
+[[https://media.discordapp.net/attachments/946072225419776030/1102140103037567066/image.png]]
+* Import/Export Preferences: Import/Export current preferences into a file.
+* Check for updates: Check for plugin updates available when lauching Blender. Updates appear in Main Utilities window.
+* Check for pre-release: Check for any pre-release plugin updates available.
+* Custom KCL Flag Scheme: Allows to change color and flag tint for every type when using Custom Theme Material setting.
