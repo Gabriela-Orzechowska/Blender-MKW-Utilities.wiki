@@ -88,6 +88,7 @@
 ** Green Channel for Translation: (G * 128) * Translation Value
 ** Blue Channel: Expresses the amount of warping in the texture's vertical direction in pixels (128 is the middle point).
 ** Alpha Channel: Expresses the amount of warping in the texture's horizontal direction in pixels (128 is the middle point).
+
 ** Base Vector: Base mapping for texture the indirect stage is affecting. (NOT indirect texture mapping)
 [[https://media.discordapp.net/attachments/946072225419776030/1102137935974895626/image.png]]
 
