@@ -1,0 +1,102 @@
+= 3D View =
+== Main Utilities ==
+* Report a bug: Open Github Issue page
+* Export scale: Scale for exporting KMP related stuff
+* 3D Cursor position to KMP Cloud: Copy 3D Cursor position as KMP Cloud pastable format to clipboard
+* Selected to KMP Cloud GOBJ: Copy objects' position as KMP Cloud pastable format for GOBJ section to clipboard
+* Merge duplicate objects: Merge all .001s objects into one
+* Get current Vertex Color (Vertex Paint Mode): Get vertex color of currently selected vertex (might be broken rn)
+
+== KCL Settings ==
+* Material:
+** Random color
+** Use custom scheme: Each KCL type will have it's own color (editable in preferences). Adds tint to BLIGHT, trickable and reject
+** Keep original: Don't modify material
+* Name:
+** Flag only: Rename to "_00_F0000" format
+** Add Type Label: Rename to "TYPE_00_F0000" format
+** Add Type and Variant Label: Rename to "TYPE_000_00_F0000" format
+** Add to original: Add flag to original name. eg: "Bridge" -> "Bridge_00_F0000"
+* Auto-separate in Edit Mode: Applying flag in edit mode will separate selected faces to apply flag only to them
+
+== KCL Utilities ==
+* Current object flag: Display flag information of currently selected object
+** Get Flag Values: Get values of the object
+* KCL Variant Selector:
+** Type: Main type of the road: (eg. Road, Offroad, Boost Ramp)
+** Variant: Variant of the type: (eg. Grass, Sand, Mud)
+** Wheel Depth: Higher values will move tyres more into the ground
+** Shadow: Defines BLIGHT index
+** Trickable: Enables ability to perform a stunt trick
+** Reject road: Pushes the player away from driving on it
+** Soft wall: Specific type of wall that is used by Nintendo to avoid Bean Corners
+** KMP Index (Fall boundary): Defines pocha index to use
+* Apply Flag: Apply current selected flag to object/faces. Works on multi-object editing.
+* Update BLIGHT: Update BLIGHT/Shadow value without modifying other flag bits. Works on multi-object editing.
+
+== AREA Utilities ==
+* Import KMP AREAs: Import AREAs from KMP into the scene
+* AREA to KMP Cloud: Copy AREA objects' position as KMP Cloud pastable format for AREA section to clipboard
+* Create cube AREA Model: Create new cubic AREA
+* Create cylinder AREA Model: Create new cylindrical AREA
+* AREA Type: Select currently selected AREA Type
+* Priority: When 2 or more AREAs are overlapping, use the one with higher priority
+* Various AREA specific settings.
+
+== Opening Camera Utilities ==
+* Setup Scene: Set proper scene settings for camera editing.
+* Create Camera: Creates new camera objects and its viewpoint
+* CAME to KMP Cloud: Copy camera objects' position as KMP Cloud pastable format for CAME section to clipboard
+* Camera Settings:
+** ID Offset: Offset IDs when exporting. Set to number of existing cameras in KMP.
+** Use as First CAME: Set this camera as the first one.
+** Next Camera: Select next camera object.
+** Custom Route ID: Assign route ID for the camera.
+** Duration (frames): Duration in frames (60 frames/second).
+* Switch to next after finished: Automatically switch to next camera if assigned.
+* Disable looping: Stop playback after all cameras have played.
+
+== Route Utilities ==
+* Keyframes to KMP Cloud Route: Copy keyframes as Route Points as KMP Cloud pastable format for POTI section to clipboard.
+* Timeline to KMP Cloud Route: Create route based on timeline movement as KMP Cloud pastable format for POTI section to clipboard.
+* Timeline route resolution: Number of points to create timeline-based route.
+
+== Material/Shader Utilities ==
+* Auto-add Vertex Colours Data: Automatically add Color Attribute to newly created objects with proper format.
+* Remove duplicate materials: Remove all .001s materials.
+* Add Vertex Colours Nodes: Automatically add Texture * Raster color node setup. Works on all selected.
+* Add Alpha Blend/Hashed/Clip: Automatically change Alpha Mode and connect texture Alpha to Shader if not present. Works on all selected.
+* Remove Specular and Metalic: Remove both values for cleaner and more accurate display. Works on all selected.
+* Restore Specular: Restore default Specular value for baking. Works on all selected.
+
+= Shader Graph Editor =
+== Shader Node Group Utilities (Legacy) ==
+* Add Mirror U/V/UV Node: Add a node that works like Mirror Wrap.
+
+== Custom Nodes ==
+* Wii TEV Stage Node: Replicates behaviour of Wii TEV Shader with equation: (D±((1-C)×A+C×B)+Bias)×Scale
+* Wii Indirect Stage Node: Replicates behaviour of Wii Indirect Stage with: (No Rotation function yet)
+** Green Channel for Translation: (G * 128) * Translation Value
+** Blue Channel: Expresses the amount of warping in the texture's vertical direction in pixels (128 is the middle point).
+** Alpha Channel: Expresses the amount of warping in the texture's horizontal direction in pixels (128 is the middle point).
+
+= Exporting =
+* Autodesk COLLADA: Export .dae in Autodesk format (FBX Converter is attached to the plugin).
+* Export Minimap BRRES: Export minimap BRRES using ABMatt, with bone setup. (Requires ABMatt to be installed).
+* Export KCL: Export KCL file using Wiimm's KCL Tool.
+** Export Settings
+*** Scale: Export scale
+*** Selection only: Export only selected objects
+*** Only objects with KCL flag: Do not export any objects without flag attached (will cause random flag to be attached to them)
+** Un-Bean Corner:
+*** None
+*** Lower walls: Lower walls by certain value to avoid Bean Corners:
+**** Amount: Default 30 (KCL scale)
+**** Degree: Default 45. Maximum angle of wall from vertical orientation to be affected
+*** Soften Walls: Change all wall flags and enabled Soft Wall setting
+*** Both: Avoid
+** WKCLT Settings: Various wkclt encode setings, including Custom Quality containing all octree encoding settings.
+** Encode Transformations: Transform KCL during encoding
+*** Use Export Scale for Translation: Multiply Translate and Shift transformations by Export Scale.
+[[https://media.discordapp.net/attachments/946072225419776030/1102135981961920552/image.png|thumb]]
+
