@@ -1,5 +1,6 @@
 = 3D View =
 == Main Utilities ==
+[[https://cdn.discordapp.com/attachments/946072225419776030/1102137041979985970/image.png]]
 * Report a bug: Open Github Issue page
 * Export scale: Scale for exporting KMP related stuff
 * 3D Cursor position to KMP Cloud: Copy 3D Cursor position as KMP Cloud pastable format to clipboard
@@ -8,6 +9,7 @@
 * Get current Vertex Color (Vertex Paint Mode): Get vertex color of currently selected vertex (might be broken rn)
 
 == KCL Settings ==
+[[https://media.discordapp.net/attachments/946072225419776030/1102137083319025744/image.png]]
 * Material:
 ** Random color
 ** Use custom scheme: Each KCL type will have it's own color (editable in preferences). Adds tint to BLIGHT, trickable and reject
@@ -20,6 +22,7 @@
 * Auto-separate in Edit Mode: Applying flag in edit mode will separate selected faces to apply flag only to them
 
 == KCL Utilities ==
+[[https://cdn.discordapp.com/attachments/946072225419776030/1102137127652839454/image.png]]
 * Current object flag: Display flag information of currently selected object
 ** Get Flag Values: Get values of the object
 * KCL Variant Selector:
@@ -35,6 +38,7 @@
 * Update BLIGHT: Update BLIGHT/Shadow value without modifying other flag bits. Works on multi-object editing.
 
 == AREA Utilities ==
+[[https://media.discordapp.net/attachments/946072225419776030/1102137196200329269/image.png]]
 * Import KMP AREAs: Import AREAs from KMP into the scene
 * AREA to KMP Cloud: Copy AREA objects' position as KMP Cloud pastable format for AREA section to clipboard
 * Create cube AREA Model: Create new cubic AREA
@@ -44,6 +48,7 @@
 * Various AREA specific settings.
 
 == Opening Camera Utilities ==
+[[https://media.discordapp.net/attachments/946072225419776030/1102137265888690216/image.png]]
 * Setup Scene: Set proper scene settings for camera editing.
 * Create Camera: Creates new camera objects and its viewpoint
 * CAME to KMP Cloud: Copy camera objects' position as KMP Cloud pastable format for CAME section to clipboard
@@ -57,11 +62,13 @@
 * Disable looping: Stop playback after all cameras have played.
 
 == Route Utilities ==
+[[https://media.discordapp.net/attachments/946072225419776030/1102137313494052904/image.png]]
 * Keyframes to KMP Cloud Route: Copy keyframes as Route Points as KMP Cloud pastable format for POTI section to clipboard.
 * Timeline to KMP Cloud Route: Create route based on timeline movement as KMP Cloud pastable format for POTI section to clipboard.
 * Timeline route resolution: Number of points to create timeline-based route.
 
 == Material/Shader Utilities ==
+[[https://media.discordapp.net/attachments/946072225419776030/1102137349695086632/image.png]]
 * Auto-add Vertex Colours Data: Automatically add Color Attribute to newly created objects with proper format.
 * Remove duplicate materials: Remove all .001s materials.
 * Add Vertex Colours Nodes: Automatically add Texture * Raster color node setup. Works on all selected.
@@ -70,15 +77,18 @@
 * Restore Specular: Restore default Specular value for baking. Works on all selected.
 
 = Shader Graph Editor =
+[[https://media.discordapp.net/attachments/946072225419776030/1102137784703143946/image.png]]
 == Shader Node Group Utilities (Legacy) ==
 * Add Mirror U/V/UV Node: Add a node that works like Mirror Wrap.
 
 == Custom Nodes ==
 * Wii TEV Stage Node: Replicates behaviour of Wii TEV Shader with equation: (D±((1-C)×A+C×B)+Bias)×Scale
+[[https://media.discordapp.net/attachments/946072225419776030/1102137899312484452/image.png]]
 * Wii Indirect Stage Node: Replicates behaviour of Wii Indirect Stage with: (No Rotation function yet)
 ** Green Channel for Translation: (G * 128) * Translation Value
 ** Blue Channel: Expresses the amount of warping in the texture's vertical direction in pixels (128 is the middle point).
 ** Alpha Channel: Expresses the amount of warping in the texture's horizontal direction in pixels (128 is the middle point).
+[[https://media.discordapp.net/attachments/946072225419776030/1102137935974895626/image.png]]
 
 = Exporting =
 * Autodesk COLLADA: Export .dae in Autodesk format (FBX Converter is attached to the plugin).
