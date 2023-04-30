@@ -113,7 +113,7 @@
 [[https://media.discordapp.net/attachments/946072225419776030/1102135981961920552/image.png|thumb]]
 
 = Preferences =
-[[https://media.discordapp.net/attachments/946072225419776030/1102140103037567066/image.png]]
+[[https://media.discordapp.net/attachments/946072225419776030/1102159473100988416/image.png]]
 * Import/Export Preferences: Import/Export current preferences into a file.
 * Check for updates: Check for plugin updates available when lauching Blender. Updates appear in Main Utilities window.
 * Check for pre-release: Check for any pre-release plugin updates available.
