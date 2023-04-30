@@ -1,57 +1,57 @@
 = 3D View =
 == Main Utilities ==
 [[https://cdn.discordapp.com/attachments/946072225419776030/1102137041979985970/image.png]]
-* Report a bug: Open Github Issue page
-* Export scale: Scale for exporting KMP related stuff
-* 3D Cursor position to KMP Cloud: Copy 3D Cursor position as KMP Cloud pastable format to clipboard
-* Selected to KMP Cloud GOBJ: Copy objects' position as KMP Cloud pastable format for GOBJ section to clipboard
-* Merge duplicate objects: Merge all .001s objects into one
-* Get Current Vertex Color (Vertex Paint Mode): Get vertex color of currently selected vertex (might be broken rn)
+* Report a bug: Open Github Issue page.
+* Export scale: Scale for exporting KMP related stuff.
+* 3D Cursor position to KMP Cloud: Copy 3D Cursor position as KMP Cloud pastable format to clipboard.
+* Selected to KMP Cloud GOBJ: Copy objects' position as KMP Cloud pastable format for GOBJ section to clipboard.
+* Merge duplicate objects: Merge all .001s objects into one.
+* Get Current Vertex Color (Vertex Paint Mode): Get vertex color of currently selected vertex (might be broken rn).
 
 == KCL Settings ==
 [[https://media.discordapp.net/attachments/946072225419776030/1102137083319025744/image.png]]
 * Material:
-** Random color
-** Use custom scheme: Each KCL type will have it's own color (editable in preferences). Adds tint to BLIGHT, trickable and reject
-** Keep original: Don't modify material
+** Random color.
+** Use custom scheme: Each KCL type will have it's own color (editable in preferences). Adds tint to BLIGHT, trickable and reject.
+** Keep original: Don't modify material.
 * Name:
-** Flag only: Rename to "_00_F0000" format
-** Add Type Label: Rename to "TYPE_00_F0000" format
-** Add Type and Variant Label: Rename to "TYPE_000_00_F0000" format
-** Add to original: Add flag to original name. eg: "Bridge" -> "Bridge_00_F0000"
-* Auto-separate in Edit Mode: Applying flag in edit mode will separate selected faces to apply flag only to them
+** Flag only: Rename to "_00_F0000" format.
+** Add Type Label: Rename to "TYPE_00_F0000" format.
+** Add Type and Variant Label: Rename to "TYPE_000_00_F0000" format.
+** Add to original: Add flag to original name. eg: "Bridge" -> "Bridge_00_F0000".
+* Auto-separate in Edit Mode: Applying flag in edit mode will separate selected faces to apply flag only to them.
 
 == KCL Utilities ==
 [[https://cdn.discordapp.com/attachments/946072225419776030/1102137127652839454/image.png]]
-* Current object flag: Display flag information of currently selected object
-** Get Flag Values: Get values of the object
+* Current object flag: Display flag information of currently selected object.
+** Get Flag Values: Get values of the object to the selector.
 * KCL Variant Selector:
-** Type: Main type of the road: (eg. Road, Offroad, Boost Ramp)
-** Variant: Variant of the type: (eg. Grass, Sand, Mud)
-** Wheel Depth: Higher values will move tyres more into the ground
-** Shadow: Defines BLIGHT index
-** Trickable: Enables ability to perform a stunt trick
-** Reject road: Pushes the player away from driving on it
-** Soft wall: Specific type of wall that is used by Nintendo to avoid Bean Corners
-** KMP Index (Fall boundary): Defines pocha index to use
-* Apply Flag: Apply current selected flag to object/faces. Works on multi-object editing.
+** Type: Main type of the road: (eg. Road, Offroad, Boost Ramp).
+** Variant: Variant of the type: (eg. Grass, Sand, Mud).
+** Wheel Depth: Higher values will move tyres more into the ground.
+** Shadow: Defines BLIGHT index.
+** Trickable: Enables ability to perform a stunt trick.
+** Reject road: Pushes the player away from driving on it.
+** Soft wall: Specific type of wall that is used by Nintendo to avoid Bean Corners.
+** KMP Index (Fall boundary): Defines pocha index to use.
+* Apply Flag: Apply current selected flag to object/faces. Works on multi-object editing..
 * Update BLIGHT: Update BLIGHT/Shadow value without modifying other flag bits. Works on multi-object editing.
 
 == AREA Utilities ==
 [[https://media.discordapp.net/attachments/946072225419776030/1102137196200329269/image.png]]
-* Import KMP AREAs: Import AREAs from KMP into the scene
-* AREA to KMP Cloud: Copy AREA objects' position as KMP Cloud pastable format for AREA section to clipboard
-* Create cube AREA Model: Create new cubic AREA
-* Create cylinder AREA Model: Create new cylindrical AREA
-* AREA Type: Select currently selected AREA Type
-* Priority: When 2 or more AREAs are overlapping, use the one with higher priority
+* Import KMP AREAs: Import AREAs from KMP into the scene.
+* AREA to KMP Cloud: Copy AREA objects' position as KMP Cloud pastable format for AREA section to clipboard.
+* Create cube AREA Model: Create new cubic AREA.
+* Create cylinder AREA Model: Create new cylindrical AREA.
+* AREA Type: Select type of currently selected AREA.
+* Priority: When 2 or more AREAs are overlapping, use the one with higher priority.
 * Various AREA specific settings.
 
 == Opening Camera Utilities ==
 [[https://media.discordapp.net/attachments/946072225419776030/1102137265888690216/image.png]]
 * Setup Scene: Set proper scene settings for camera editing.
-* Create Camera: Creates new camera objects and its viewpoint
-* CAME to KMP Cloud: Copy camera objects' position as KMP Cloud pastable format for CAME section to clipboard
+* Create Camera: Creates new camera objects and its viewpoint.
+* CAME to KMP Cloud: Copy camera objects' position as KMP Cloud pastable format for CAME section to clipboard.
 * Camera Settings:
 ** ID Offset: Offset IDs when exporting. Set to number of existing cameras in KMP.
 ** Use as First CAME: Set this camera as the first one.
@@ -71,7 +71,7 @@
 [[https://media.discordapp.net/attachments/946072225419776030/1102137349695086632/image.png]]
 * Auto-add Vertex Colours Data: Automatically add Color Attribute to newly created objects with proper format.
 * Remove duplicate materials: Remove all .001s materials.
-* Add Vertex Colours Nodes: Automatically add Texture * Raster color node setup. Works on all selected.
+* Add Vertex Colours Nodes: Automatically add Texture × Vertex Color node setup. Works on all selected.
 * Add Alpha Blend/Hashed/Clip: Automatically change Alpha Mode and connect texture Alpha to Shader if not present. Works on all selected.
 * Remove Specular and Metalic: Remove both values for cleaner and more accurate display. Works on all selected.
 * Restore Specular: Restore default Specular value for baking. Works on all selected.
@@ -93,7 +93,7 @@
 [[https://media.discordapp.net/attachments/946072225419776030/1102137935974895626/image.png]]
 
 = Exporting =
-* Autodesk COLLADA: Export .dae in Autodesk format (FBX Converter is attached to the plugin).
+* Autodesk COLLADA: Export .dae in Autodesk format (FBX Converter is attached with the plugin).
 * Export Minimap BRRES: Export minimap BRRES using ABMatt, with bone setup. (Requires ABMatt to be installed).
 * Export KCL: Export KCL file using Wiimm's KCL Tool.
 ** Export Settings
