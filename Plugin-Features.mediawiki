@@ -85,7 +85,7 @@
 * Wii TEV Stage Node: Replicates behaviour of Wii TEV Shader with equation: (D±((1-C)×A+C×B)+Bias)×Scale
 [[https://media.discordapp.net/attachments/946072225419776030/1102137899312484452/image.png]]
 * Wii Indirect Stage Node: Replicates behaviour of Wii Indirect Stage with: (No Rotation function yet)
-** Green Channel for Translation: (G * 128) * Translation Value
+** Green Channel for Translation: (G - 128) * Translation Value
 ** Blue Channel: Expresses the amount of warping in the texture's vertical direction in pixels (128 is the middle point).
 ** Alpha Channel: Expresses the amount of warping in the texture's horizontal direction in pixels (128 is the middle point).
 
