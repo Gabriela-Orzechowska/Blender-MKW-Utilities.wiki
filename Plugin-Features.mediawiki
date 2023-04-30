@@ -6,7 +6,7 @@
 * 3D Cursor position to KMP Cloud: Copy 3D Cursor position as KMP Cloud pastable format to clipboard
 * Selected to KMP Cloud GOBJ: Copy objects' position as KMP Cloud pastable format for GOBJ section to clipboard
 * Merge duplicate objects: Merge all .001s objects into one
-* Get current Vertex Color (Vertex Paint Mode): Get vertex color of currently selected vertex (might be broken rn)
+* Get Current Vertex Color (Vertex Paint Mode): Get vertex color of currently selected vertex (might be broken rn)
 
 == KCL Settings ==
 [[https://media.discordapp.net/attachments/946072225419776030/1102137083319025744/image.png]]
